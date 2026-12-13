@@ -16,7 +16,7 @@ focused on Core Java, MySQL/JDBC, and full-stack web development.
 
 **M/S. Tamim Construction Web Platform** — Live corporate website ([Live Site](https://tamimconstruction.com) | [Repo](https://github.com/taha011s/tamim-construction-web))
 
-**Inventory & Order Management System** — Core Java, MySQL, JDBC · *Repository coming soon.*
+**Inventory & Order Management System** — Core Java, MySQL, JDBC · [Repo](https://github.com/taha011s/inventory-order-management-java)
 
 ## Connect
 
